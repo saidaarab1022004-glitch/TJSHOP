@@ -6,7 +6,7 @@ Built with Next.js 15 (App Router), React 19, TypeScript (strict), Tailwind CSS 
 
 ## Run it locally
 
-You need [Node.js](https://nodejs.org) 20 or newer.
+You need [Node.js](https://nodejs.org) 22.19 or newer.
 
 ```bash
 npm install
@@ -18,9 +18,9 @@ Open http://localhost:3000.
 
 If `GOOGLE_SHEETS_WEBHOOK_URL` is empty, orders still work locally: they are printed in the terminal instead of being sent to the sheet. In production a missing URL makes the order fail with an error, so no order is ever silently lost.
 
-Other commands: `npm run build`, `npm start`, `npm run typecheck`.
+Other commands: `npm run build`, `npm start`, `npm run typecheck`, `npm run deploy` (build and deploy to Cloudflare from your computer).
 
-**To judge speed, use `npm run preview`** (builds, then serves the fast production version on http://localhost:3000). `npm run dev` is the development mode: it compiles each page the first time you open it, so it is always slow and is not what customers see.
+**To judge speed, use `npm run preview`**: it builds the Cloudflare version and serves it on http://localhost:8787, as customers will get it. `npm run dev` compiles each page the first time you open it, so it is always slow and is not what customers see.
 
 ## Environment variables
 
@@ -106,7 +106,22 @@ Texts for both languages are in [src/lib/i18n/dictionaries.ts](src/lib/i18n/dict
 
 Brand colors (emerald green, red-orange buy buttons) are CSS variables at the top of [src/app/globals.css](src/app/globals.css). The logo is an SVG in [src/components/brand-mark.tsx](src/components/brand-mark.tsx); the favicon is [src/app/icon.svg](src/app/icon.svg). Hero slider text is in `slides` in the dictionaries; its photos are set at the top of [src/app/page.tsx](src/app/page.tsx). Category photos are `categoryImages` in [src/lib/config.ts](src/lib/config.ts). The promo banners in the middle of the home page take their discount from your real product prices and their free-shipping amount from config.
 
-## Deploy to Vercel
+## Deploy to Cloudflare Workers
+
+The site runs on Cloudflare Workers through the official Next.js adapter, [OpenNext](https://opennext.js.org/cloudflare). Settings are in [wrangler.jsonc](wrangler.jsonc) and [open-next.config.ts](open-next.config.ts). Use **Workers**, not Pages: Cloudflare Pages cannot run this app's server pages and order API.
+
+1. In the Cloudflare dashboard, go to **Workers & Pages → Create → Workers → Import a repository** and pick this GitHub repository.
+2. Name the Worker **`tjshop`**. It must match `"name"` in `wrangler.jsonc`; if you use another name, change both `tjshop` values in that file.
+3. Build settings:
+   - **Build command:** `npx opennextjs-cloudflare build`
+   - **Deploy command:** `npx opennextjs-cloudflare deploy`
+4. Under **Settings → Build → Variables and secrets**, add `NEXT_PUBLIC_SITE_URL` and `NEXT_PUBLIC_WHATSAPP_NUMBER`. They are written into the pages when the site is built.
+5. Under **Settings → Variables and Secrets** (the Worker's runtime settings), add `GOOGLE_SHEETS_WEBHOOK_URL` and `GOOGLE_SHEETS_SECRET` as **Secret**. Without them, orders fail on purpose.
+6. Redeploy. Every push to `main` then deploys automatically.
+
+Cloudflare builds with Node.js 22.19 (set in [.node-version](.node-version)); Wrangler needs 22.19 or newer. To test the Cloudflare version on your own computer, run `npm run preview` (http://localhost:8787). OpenNext warns that Windows is not fully supported, so trust the Cloudflare build over a local Windows one.
+
+## Deploy to Vercel (alternative)
 
 1. Push this folder to a GitHub repository.
 2. On [vercel.com](https://vercel.com), click **Add New → Project** and import the repository. The defaults are correct.

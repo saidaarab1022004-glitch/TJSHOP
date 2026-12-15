@@ -10,3 +10,7 @@ next-env.d.ts
 .claude/
 # Unrelated archive (Frappe Builder), not part of this app
 builder-develop.zip
+# Cloudflare build output and local secrets
+.open-next
+.wrangler
+.dev.vars

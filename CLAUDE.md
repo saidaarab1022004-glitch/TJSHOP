@@ -22,12 +22,17 @@ TJ STORE: a Moroccan general-goods store replacing https://tajirhor.youcan.store
 ```bash
 npm install
 npm run dev        # http://localhost:3000 (Turbopack; slow first compile per page, not representative)
-npm run preview    # production build + start: use this to judge speed
+npm run preview    # Cloudflare (OpenNext) build served by wrangler on :8787: use this to judge speed
+npm run deploy     # build + deploy to Cloudflare Workers
 npm run build
 npm run typecheck
 ```
 
-Node.js is not installed system-wide on the owner's machine. Earlier sessions used a portable Node in the session scratchpad, which may have been cleared. Source images were resized with sharp (hero 1600 px, products 1000 px) to cut page weight.
+Node.js is not installed system-wide on the owner's machine. Earlier sessions used a portable Node in the session scratchpad, which may have been cleared. Wrangler needs Node >= 22.19 (pinned in `.node-version`).
+
+**Hosting: Cloudflare Workers via `@opennextjs/cloudflare`** ([wrangler.jsonc](wrangler.jsonc), Worker name `tjshop`, `IMAGES` binding for next/image). Not Cloudflare Pages. Do not add `export const runtime = "edge"`: OpenNext runs the Node runtime. `NEXT_PUBLIC_*` vars are build-time (Workers Builds variables); `GOOGLE_SHEETS_*` are runtime Worker secrets.
+
+Source images were resized with sharp (hero 1600 px, products 1000 px) to cut page weight.
 
 ## Architecture
 
