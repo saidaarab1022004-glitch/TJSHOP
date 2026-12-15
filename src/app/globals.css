@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: var(--font-readex), ui-sans-serif, system-ui, sans-serif;
+  --color-bg: var(--bg);
+  --color-fg: var(--fg);
+  --color-muted: var(--muted);
+  --color-card: var(--card);
+  --color-subtle: var(--subtle);
+  --color-line: var(--line);
+  --color-brand: var(--brand);
+  --color-brand-fg: var(--brand-fg);
+  --color-brand-ink: var(--brand-ink);
+  --color-brand-soft: var(--brand-soft);
+  --color-accent: var(--accent);
+  --color-accent-fg: var(--accent-fg);
+  --color-sale: var(--sale);
+  --color-sale-fg: var(--sale-fg);
+  --color-danger: var(--danger);
+  --color-success: var(--success);
+  --color-night: #0b2a22;
+  --color-star: var(--star);
+  --animate-fade-up: fade-up 0.5s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  --animate-fade-in: fade-in 0.6s ease-out both;
+  --animate-slide-in: slide-in 0.35s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes slide-in {
+    from { transform: translateX(var(--slide-from, 100%)); }
+    to { transform: translateX(0); }
+  }
+}
+
+/*
+ * "Souk Fresh" palette: deep emerald (trust) with a vivid red-orange for every buy button,
+ * so the call to action is the most visible thing on each screen.
+ * Every text/background pair below meets WCAG AA (4.5:1) at body sizes.
+ */
+:root {
+  --bg: #f7f8f6;
+  --fg: #111827;
+  --muted: #566070;
+  --card: #ffffff;
+  --subtle: #eef2ef;
+  --line: #e2e7e3;
+  --brand: #0f6b4f;      /* emerald: header accents, links, focus */
+  --brand-fg: #ffffff;
+  --brand-ink: #0b5a42;  /* brand-colored text */
+  --brand-soft: #e3f4ec;
+  --accent: #d4430c;     /* red-orange: buy / order buttons */
+  --accent-fg: #ffffff;
+  --sale: #dc2626;       /* discounts */
+  --sale-fg: #ffffff;
+  --star: #f59e0b;       /* rating stars */
+  --danger: #b91c1c;
+  --success: #15803d;
+  color-scheme: light;
+}
+
+.dark {
+  --bg: #0b1210;
+  --fg: #eef2ef;
+  --muted: #9aa8a1;
+  --card: #111a17;
+  --subtle: #16211d;
+  --line: #24332d;
+  --brand: #34d399;
+  --brand-fg: #052e21;
+  --brand-ink: #6ee7b7;
+  --brand-soft: #0f2e24;
+  --accent: #ff8a3d;
+  --accent-fg: #1a0d00;
+  --sale: #fb7185;
+  --sale-fg: #1a0508;
+  --star: #fbbf24;
+  --danger: #f87171;
+  --success: #4ade80;
+  color-scheme: dark;
+}
+
+html { -webkit-tap-highlight-color: transparent; scroll-behavior: smooth; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  text-rendering: optimizeLegibility;
+}
+/* Arabic glyphs read smaller than Latin at the same size; give Arabic text a touch more line height. */
+:lang(ar) body { line-height: 1.7; }
+
+:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; border-radius: 8px; }
+::selection { background: var(--brand-soft); color: var(--fg); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }
+
+/* Subtle zellige-inspired eight-point star pattern used on brand bands. */
+.zellige {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='.09' stroke-width='1.2'%3E%3Crect x='16' y='16' width='24' height='24'/%3E%3Crect x='16' y='16' width='24' height='24' transform='rotate(45 28 28)'/%3E%3C/g%3E%3C/svg%3E");
+}

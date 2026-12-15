@@ -1,0 +1,378 @@
+[
+  {
+    "id": "1",
+    "slug": "wireless-earbuds-pro",
+    "title": {
+      "ar": "سماعات لاسلكية برو مع عزل الضوضاء",
+      "en": "Pro Wireless Earbuds with Noise Cancelling"
+    },
+    "description": {
+      "ar": "صوت نقي وبيس قوي، عزل نشط للضوضاء، وبطارية تدوم حتى 30 ساعة مع علبة الشحن. مقاومة للعرق ومناسبة للرياضة، مع اتصال بلوتوث 5.3 سريع وثابت.",
+      "en": "Clear sound with deep bass, active noise cancelling, and up to 30 hours of battery with the charging case. Sweat-resistant for workouts, with fast, stable Bluetooth 5.3."
+    },
+    "price": 249,
+    "compareAtPrice": 399,
+    "images": [
+      "/images/products/earbuds-1.jpg",
+      "/images/products/earbuds-2.jpg",
+      "/images/products/earbuds-3.jpg"
+    ],
+    "category": "electronics",
+    "variants": [
+      {
+        "name": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "options": [
+          "Black",
+          "White"
+        ]
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 214,
+    "inStock": true,
+    "stockCount": 6,
+    "featured": true
+  },
+  {
+    "id": "2",
+    "slug": "smart-watch-fit",
+    "title": {
+      "ar": "ساعة ذكية رياضية Fit",
+      "en": "Fit Smart Sports Watch"
+    },
+    "description": {
+      "ar": "شاشة لمس واضحة، قياس نبضات القلب والنوم، أكثر من 100 وضع رياضي، وإشعارات الهاتف على معصمك. بطارية تدوم حتى 7 أيام.",
+      "en": "Bright touch screen, heart-rate and sleep tracking, 100+ sport modes, and phone notifications on your wrist. Up to 7 days of battery."
+    },
+    "price": 299,
+    "compareAtPrice": 449,
+    "images": [
+      "/images/products/watch-1.jpg",
+      "/images/products/watch-2.jpg"
+    ],
+    "category": "electronics",
+    "variants": [
+      {
+        "name": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "options": [
+          "Black",
+          "Silver",
+          "Rose Gold"
+        ]
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 158,
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "3",
+    "slug": "portable-blender",
+    "title": {
+      "ar": "خلاط محمول قابل للشحن",
+      "en": "Rechargeable Portable Blender"
+    },
+    "description": {
+      "ar": "حضّر العصير والسموذي في أي مكان. شحن عبر USB-C، شفرات من الفولاذ المقاوم للصدأ، وسعة 400 مل. سهل التنظيف.",
+      "en": "Make juices and smoothies anywhere. USB-C charging, stainless-steel blades and a 400 ml cup. Easy to clean."
+    },
+    "price": 159,
+    "compareAtPrice": 229,
+    "images": [
+      "/images/products/blender-1.jpg",
+      "/images/products/blender-2.jpg"
+    ],
+    "category": "home",
+    "variants": [
+      {
+        "name": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "options": [
+          "Pink",
+          "White",
+          "Green"
+        ]
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 96,
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "4",
+    "slug": "modern-table-lamp",
+    "title": {
+      "ar": "مصباح طاولة عصري بإضاءة دافئة",
+      "en": "Modern Warm-Light Table Lamp"
+    },
+    "description": {
+      "ar": "مصباح بتصميم أنيق وقاعدة خشبية، يعطي إضاءة دافئة ومريحة للغرفة أو المكتب. مناسب للقراءة والديكور.",
+      "en": "An elegant lamp with a wooden base that gives a warm, relaxing light for bedrooms and desks. Great for reading and decor."
+    },
+    "price": 129,
+    "compareAtPrice": 199,
+    "images": [
+      "/images/products/lamp-1.jpg",
+      "/images/products/lamp-2.jpg"
+    ],
+    "category": "home",
+    "variants": [],
+    "rating": 4.4,
+    "reviewCount": 73,
+    "inStock": true
+  },
+  {
+    "id": "5",
+    "slug": "oud-royal-perfume",
+    "title": {
+      "ar": "عطر عود رويال 100 مل",
+      "en": "Oud Royal Perfume 100 ml"
+    },
+    "description": {
+      "ar": "عطر شرقي فاخر بنفحات العود والعنبر والمسك. ثبات طويل يدوم طوال اليوم. مناسب للمناسبات والاستعمال اليومي.",
+      "en": "A rich oriental scent with notes of oud, amber and musk. Long-lasting all day. For special occasions and everyday wear."
+    },
+    "price": 199,
+    "compareAtPrice": 290,
+    "images": [
+      "/images/products/oud-1.jpg",
+      "/images/products/oud-2.jpg"
+    ],
+    "category": "perfumes",
+    "variants": [],
+    "rating": 4.8,
+    "reviewCount": 187,
+    "inStock": true,
+    "stockCount": 4,
+    "featured": true
+  },
+  {
+    "id": "6",
+    "slug": "rose-musk-perfume",
+    "title": {
+      "ar": "عطر مسك الورد نسائي 50 مل",
+      "en": "Rose Musk Women's Perfume 50 ml"
+    },
+    "description": {
+      "ar": "رائحة أنثوية ناعمة بالورد والمسك الأبيض. خفيفة ومناسبة للعمل والخروج.",
+      "en": "A soft, feminine blend of rose and white musk. Light enough for work and evenings out."
+    },
+    "price": 149,
+    "compareAtPrice": null,
+    "images": [
+      "/images/products/rose-1.jpg"
+    ],
+    "category": "perfumes",
+    "variants": [],
+    "rating": 4.6,
+    "reviewCount": 64,
+    "inStock": true
+  },
+  {
+    "id": "7",
+    "slug": "grey-oversized-hoodie",
+    "title": {
+      "ar": "هودي رمادي أوفرسايز",
+      "en": "Grey Oversized Hoodie"
+    },
+    "description": {
+      "ar": "هودي قطني دافئ بلون رمادي كلاسيكي وقصة واسعة مريحة. يتماشى مع الجينز والجوغر.",
+      "en": "A warm cotton hoodie in classic grey with a relaxed oversized fit. Pairs with jeans or joggers."
+    },
+    "price": 189,
+    "compareAtPrice": 259,
+    "images": [
+      "/images/products/hoodie-grey-1.jpg"
+    ],
+    "category": "fashion",
+    "variants": [
+      {
+        "name": {
+          "ar": "المقاس",
+          "en": "Size"
+        },
+        "options": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 84,
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "8",
+    "slug": "white-cotton-hoodie",
+    "title": {
+      "ar": "هودي قطني أبيض",
+      "en": "White Cotton Hoodie"
+    },
+    "description": {
+      "ar": "قطن ناعم وسميك، قصة واسعة عصرية، ودافئ لفصل الشتاء. متوفر بعدة ألوان ومقاسات.",
+      "en": "Soft, heavyweight cotton, a relaxed modern fit, and warm for winter. Several colors and sizes."
+    },
+    "price": 179,
+    "compareAtPrice": 249,
+    "images": [
+      "/images/products/hoodie-white-1.jpg"
+    ],
+    "category": "fashion",
+    "variants": [
+      {
+        "name": {
+          "ar": "المقاس",
+          "en": "Size"
+        },
+        "options": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 58,
+    "inStock": true
+  },
+  {
+    "id": "9",
+    "slug": "hair-straightener-brush",
+    "title": {
+      "ar": "فرشاة تمليس الشعر الحرارية",
+      "en": "Heated Hair Straightening Brush"
+    },
+    "description": {
+      "ar": "تمليس سريع في دقائق، تسخين خلال 60 ثانية، وحماية من الحرارة الزائدة. مناسبة لكل أنواع الشعر.",
+      "en": "Straighten in minutes: heats up in 60 seconds, with overheat protection. Suits all hair types."
+    },
+    "price": 189,
+    "compareAtPrice": 279,
+    "images": [
+      "/images/products/straightener-1.jpg"
+    ],
+    "category": "beauty",
+    "variants": [],
+    "rating": 4.6,
+    "reviewCount": 139,
+    "inStock": true,
+    "featured": true
+  },
+  {
+    "id": "10",
+    "slug": "vitamin-c-serum-set",
+    "title": {
+      "ar": "سيروم فيتامين C مع كريم مرطب",
+      "en": "Vitamin C Serum & Moisturizer Set"
+    },
+    "description": {
+      "ar": "سيروم فيتامين C لبشرة أكثر إشراقًا، مع كريم مرطب خفيف. روتين بسيط صباحًا ومساءً.",
+      "en": "A vitamin C serum for brighter-looking skin, plus a light moisturizer. A simple morning and evening routine."
+    },
+    "price": 219,
+    "compareAtPrice": 320,
+    "images": [
+      "/images/products/serum-1.jpg",
+      "/images/products/serum-2.jpg"
+    ],
+    "category": "beauty",
+    "variants": [],
+    "rating": 4.7,
+    "reviewCount": 102,
+    "inStock": true
+  },
+  {
+    "id": "11",
+    "slug": "car-phone-holder",
+    "title": {
+      "ar": "حامل هاتف مغناطيسي للسيارة",
+      "en": "Magnetic Car Phone Holder"
+    },
+    "description": {
+      "ar": "تثبيت قوي بالمغناطيس، دوران 360 درجة، وتركيب سهل على فتحة التكييف.",
+      "en": "Strong magnetic grip, 360-degree rotation, and easy mounting on the air vent."
+    },
+    "price": 79,
+    "compareAtPrice": 120,
+    "images": [
+      "/images/products/holder-1.jpg",
+      "/images/products/holder-2.jpg"
+    ],
+    "category": "electronics",
+    "variants": [],
+    "rating": 4.3,
+    "reviewCount": 47,
+    "inStock": false
+  },
+  {
+    "id": "12",
+    "slug": "ceramic-vase-set",
+    "title": {
+      "ar": "طقم مزهريات سيراميك للديكور",
+      "en": "Ceramic Decor Vase Set"
+    },
+    "description": {
+      "ar": "ثلاث مزهريات بتصميم عصري وألوان هادئة، تضيف لمسة أنيقة لأي ركن في البيت.",
+      "en": "Three modern vases in calm tones that add an elegant touch to any corner of your home."
+    },
+    "price": 169,
+    "compareAtPrice": 240,
+    "images": [
+      "/images/products/vase-1.jpg",
+      "/images/products/vase-2.jpg"
+    ],
+    "category": "home",
+    "variants": [],
+    "rating": 4.5,
+    "reviewCount": 39,
+    "inStock": true
+  },
+  {
+    "id": "13",
+    "slug": "wireless-headphones",
+    "title": {
+      "ar": "سماعة رأس لاسلكية مريحة",
+      "en": "Comfort Wireless Headphones"
+    },
+    "description": {
+      "ar": "صوت غني ووسائد ناعمة للأذن، بطارية حتى 40 ساعة، وقابلة للطي لسهولة الحمل.",
+      "en": "Rich sound, soft ear cushions, up to 40 hours of battery, and a foldable design for travel."
+    },
+    "price": 279,
+    "compareAtPrice": 399,
+    "images": [
+      "/images/products/headphones-1.jpg",
+      "/images/products/headphones-2.jpg"
+    ],
+    "category": "electronics",
+    "variants": [
+      {
+        "name": {
+          "ar": "اللون",
+          "en": "Color"
+        },
+        "options": [
+          "Black"
+        ]
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 92,
+    "inStock": true,
+    "featured": true
+  }
+]

@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.env
+.env.local
+*.tsbuildinfo
+next-env.d.ts
+.env*.local
+# Local Claude Code state
+.claude/
+# Unrelated archive (Frappe Builder), not part of this app
+builder-develop.zip
